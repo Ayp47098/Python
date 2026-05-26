@@ -1,0 +1,2 @@
+# Remove spaces from string.
+
